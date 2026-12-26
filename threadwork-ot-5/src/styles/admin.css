@@ -1,0 +1,32 @@
+/* Staff area */
+.admin-login { max-width: 360px; }
+.admin-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin: 20px 0 8px; }
+.admin-stats { display: flex; flex-wrap: wrap; gap: 8px 22px; color: var(--ink-soft); font-size: 0.92rem; }
+.admin-stats strong { font-family: 'Fraunces', serif; font-size: 1.3rem; color: var(--moss-dark); margin-right: 4px; }
+.admin-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 16px 0; }
+.admin-tabs button {
+  background: none; border: none; padding: 10px 16px; font-size: 0.95rem; color: var(--ink-soft);
+  border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.admin-tabs button.on { color: var(--ink); border-bottom-color: var(--ochre); font-weight: 600; }
+.admin-filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; margin-bottom: 14px; }
+.admin-filters label { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; }
+.admin-filters select { padding: 8px 10px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); font-family: inherit; }
+.admin-filters .admin-check { flex-direction: row; align-items: center; gap: 8px; padding-bottom: 8px; }
+.admin-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+.admin-table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 0.88rem; }
+.admin-table th, .admin-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.admin-table th { background: #E9ECE4; font-weight: 600; }
+.admin-table tr:last-child td { border-bottom: none; }
+.muted { color: var(--ink-soft); font-size: 0.82rem; }
+.status { font-family: inherit; padding: 5px 8px; border-radius: 4px; border: 1px solid var(--line); background: var(--surface); }
+.status-confirmed { border-color: var(--moss); color: var(--moss-dark); }
+.status-cancelled { border-color: var(--clay); color: var(--clay); }
+.status-pending { border-color: var(--ochre); }
+.admin-messages { display: grid; gap: 12px; }
+.admin-message { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--line); padding: 14px 16px; }
+.admin-message.unread { border-left-color: var(--ochre); }
+.admin-message p { margin: 8px 0 0; max-width: none; color: var(--ink); }
+.admin-message-head { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+.icon-btn { margin-left: auto; background: none; border: none; color: var(--moss); padding: 4px; display: flex; }
+.form-note { font-size: 0.82rem; margin: 0; }
